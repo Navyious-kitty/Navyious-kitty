@@ -22,7 +22,7 @@
 
 <p align=center> ˗ˋˏˎˊ˗‿︵﹏﹏﹏﹏︵‿ꔛ꧁⊱٭⊰༼♰༽⊱٭⊰꧂ꔛ‿︵﹏﹏﹏﹏︵‿˗ˋˏˎˊ˗
 
-### *<p align=center>* ![image alt](https://github.com/Navyious-kitty/Navyious-kitty/blob/be611e6556156b3df0c9de300344461a5bc812c3/Untitled24_20260904193428.png) 
+### *<p align=center>* ![image alt](https://github.com/Navyious-kitty/Navyious-kitty/blob/40e321312b626c6cdadb7db91f1b6ecb1ffbb55c/Untitled24_20260823142114.png) 
 
 ### *<p align=center>* ꧁♰┈╼⋅•⋅⊰∙∘☽⊱𝐀𝐛𝐨𝐮𝐭 𝐦𝐞: 𝓷𝓪𝓿𝔂𝓲𝓪⊰☾∘∙⊱⋅•⋅╾┈♰꧂🪶
 *<p align=center>*           ┆іᥒ𝗍ᥱrᥱs𝗍s:  
